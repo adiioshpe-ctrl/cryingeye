@@ -1,0 +1,6 @@
+# להתעלם מקובץ ההגדרות והסודות החסויים כדי שלא יעלה ל-GitHub
+crying_eye/secrets.h
+
+# להתעלם מתיקיות בנייה זמניות של Arduino IDE
+crying_eye/build/
+crying_eye/libraries/

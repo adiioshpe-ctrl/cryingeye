@@ -1,0 +1,17 @@
+{
+  "name": "ממשק חיישנים שומשום",
+  "short_name": "שומשום",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#08090f",
+  "theme_color": "#08090f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/8207/8207399.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
